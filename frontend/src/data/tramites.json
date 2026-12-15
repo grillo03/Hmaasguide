@@ -1,0 +1,146 @@
+[
+  {
+    "id": "curp-descarga",
+    "categoria": "Gobierno",
+    "icono": "🪪",
+    "titulo": "Descargar tu CURP",
+    "descripcion": "Obtén tu Clave Única de Registro de Población de forma gratuita desde el portal oficial del RENAPO.",
+    "tiempoEstimado": "5 minutos",
+    "nombreInstitucion": "RENAPO – Secretaría de Gobernación",
+    "urlOficial": "https://www.gob.mx/curp",
+    "fechaVerificacion": "2025-07-01",
+    "requisitos": [
+      "Conexión a internet",
+      "Conocer tu CURP o tener a la mano tu acta de nacimiento",
+      "Un dispositivo para guardar o imprimir el documento"
+    ],
+    "pasos": [
+      {
+        "numero": 1,
+        "titulo": "Entra al portal oficial",
+        "descripcion": "Abre el navegador y visita el sitio www.gob.mx/curp. Asegúrate de que la dirección comience con https:// y veas el candado de seguridad junto a la barra de dirección.",
+        "consejo": "Si alguien te manda un enlace diferente a www.gob.mx/curp, no lo uses. Escribe la dirección tú mismo en el navegador."
+      },
+      {
+        "numero": 2,
+        "titulo": "Elige cómo buscar tu CURP",
+        "descripcion": "Verás dos opciones: buscar escribiendo tu CURP directamente, o buscar con tus datos personales (nombre, fecha de nacimiento, estado de nacimiento y sexo). Elige la que te sea más fácil."
+      },
+      {
+        "numero": 3,
+        "titulo": "Ingresa tus datos y haz clic en Buscar",
+        "descripcion": "Escribe la información solicitada con cuidado. Los nombres deben escribirse tal como aparecen en tu acta de nacimiento. Cuando termines, presiona el botón Buscar.",
+        "consejo": "Si el sistema no encuentra tus datos, verifica que no haya errores de ortografía ni espacios de más."
+      },
+      {
+        "numero": 4,
+        "titulo": "Descarga o imprime tu CURP",
+        "descripcion": "El sistema mostrará tu CURP junto con tus datos registrados. Puedes guardar el documento en PDF usando el botón Descargar, o imprimirlo directamente desde tu navegador.",
+        "consejo": "El documento descargado de www.gob.mx/curp tiene la misma validez que el impreso en papel."
+      }
+    ],
+    "notaImportante": "La descarga de tu CURP es completamente gratuita. Ninguna página oficial te pedirá pagar para obtenerla. Si algún sitio te solicita pago, es una página falsa.",
+    "etiquetaDemostrativa": true
+  },
+  {
+    "id": "afore-aforeWeb",
+    "categoria": "Finanzas",
+    "icono": "💰",
+    "titulo": "Consultar tu AFORE en AforeWeb",
+    "descripcion": "Revisa el saldo y los movimientos de tu cuenta de retiro en AforeWeb, el portal oficial de la CONSAR.",
+    "tiempoEstimado": "10 minutos",
+    "nombreInstitucion": "CONSAR – Comisión Nacional del Sistema de Ahorro para el Retiro",
+    "urlOficial": "https://www.aforeweb.com.mx",
+    "fechaVerificacion": "2025-07-01",
+    "requisitos": [
+      "Conexión a internet",
+      "Tu número de Seguridad Social (NSS) del IMSS",
+      "Tu CURP",
+      "Una cuenta de correo electrónico activa",
+      "Tu teléfono celular (para recibir un código de verificación)"
+    ],
+    "pasos": [
+      {
+        "numero": 1,
+        "titulo": "Entra a AforeWeb",
+        "descripcion": "Abre el navegador y escribe la dirección www.aforeweb.com.mx. Verifica que la dirección comience con https:// y que veas el candado de seguridad.",
+        "consejo": "AforeWeb es el único portal oficial de la CONSAR para consultar tu AFORE. Desconfía de sitios con nombres parecidos pero direcciones diferentes."
+      },
+      {
+        "numero": 2,
+        "titulo": "Regístrate o inicia sesión",
+        "descripcion": "Si es tu primera vez, selecciona Regístrate e ingresa tu NSS, CURP y correo electrónico. Si ya tienes cuenta, escribe tu usuario y contraseña y haz clic en Entrar."
+      },
+      {
+        "numero": 3,
+        "titulo": "Verifica tu identidad",
+        "descripcion": "El sistema enviará un código de verificación a tu correo electrónico o celular. Escribe ese código en la pantalla y haz clic en Continuar.",
+        "consejo": "Si no recibes el código en unos minutos, revisa tu carpeta de correo no deseado o spam."
+      },
+      {
+        "numero": 4,
+        "titulo": "Consulta tu saldo",
+        "descripcion": "Una vez dentro, en la sección Mi Cuenta encontrarás el saldo total de tu cuenta de retiro, desglosado por subcuentas: RCV, Vivienda y Aportaciones Voluntarias."
+      },
+      {
+        "numero": 5,
+        "titulo": "Revisa tus movimientos",
+        "descripcion": "En la sección Movimientos puedes ver el historial de aportaciones realizadas por tu patrón. Puedes filtrar por fechas para revisar períodos específicos.",
+        "consejo": "Si notas aportaciones faltantes o información incorrecta, comunícate con tu AFORE directamente o con la CONSAR al 55 5340-4770."
+      }
+    ],
+    "notaImportante": "AforeWeb no te pedirá datos bancarios ni contraseñas de otros servicios. Solo ingresa tus datos directamente en el portal oficial www.aforeweb.com.mx.",
+    "etiquetaDemostrativa": true
+  },
+  {
+    "id": "imss-cita-medica",
+    "categoria": "Salud",
+    "icono": "🏥",
+    "titulo": "Solicitar cita médica en el IMSS Digital",
+    "descripcion": "Agenda tu consulta médica en tu Unidad de Medicina Familiar del IMSS desde internet, sin necesidad de hacer fila.",
+    "tiempoEstimado": "10 minutos",
+    "nombreInstitucion": "IMSS – Instituto Mexicano del Seguro Social",
+    "urlOficial": "https://imssdigital.imss.gob.mx",
+    "fechaVerificacion": "2025-07-01",
+    "requisitos": [
+      "Conexión a internet",
+      "Número de Seguridad Social (NSS) del IMSS",
+      "CURP",
+      "Correo electrónico registrado en el IMSS o número de celular",
+      "Estar vigente como derechohabiente del IMSS"
+    ],
+    "pasos": [
+      {
+        "numero": 1,
+        "titulo": "Entra al portal IMSS Digital",
+        "descripcion": "Abre el navegador y escribe imssdigital.imss.gob.mx. Confirma que la dirección termine en .gob.mx y que veas el candado de seguridad.",
+        "consejo": "El portal oficial siempre termina en .gob.mx. Cualquier dirección diferente no es un sitio del IMSS."
+      },
+      {
+        "numero": 2,
+        "titulo": "Inicia sesión con tu cuenta IMSS Digital",
+        "descripcion": "Escribe tu NSS y contraseña y haz clic en Iniciar sesión. Si aún no tienes cuenta, selecciona Regístrate y sigue los pasos con tu NSS y CURP.",
+        "consejo": "Si olvidaste tu contraseña, usa la opción ¿Olvidaste tu contraseña? y el sistema te enviará un enlace a tu correo registrado."
+      },
+      {
+        "numero": 3,
+        "titulo": "Selecciona la opción Citas Médicas",
+        "descripcion": "En el menú principal busca la sección Citas o Citas Médicas y haz clic en ella."
+      },
+      {
+        "numero": 4,
+        "titulo": "Elige el tipo de consulta y la unidad médica",
+        "descripcion": "Selecciona el tipo de consulta (Medicina General, Medicina Familiar u otra especialidad disponible). El sistema mostrará tu Unidad de Medicina Familiar asignada.",
+        "consejo": "Si necesitas una especialidad, primero debes tener una referencia de tu médico familiar."
+      },
+      {
+        "numero": 5,
+        "titulo": "Elige fecha y hora, y confirma tu cita",
+        "descripcion": "Selecciona entre las fechas y horarios disponibles. Revisa bien los datos: unidad médica, fecha, hora y tipo de consulta. Haz clic en Confirmar cita.",
+        "consejo": "Guarda o imprime el comprobante de cita que aparece al finalizar. Te pedirán ese número al llegar a la clínica."
+      }
+    ],
+    "notaImportante": "El IMSS Digital no te solicitará pagos para agendar una cita. Las consultas de Medicina Familiar son gratuitas para derechohabientes. Si un sitio te pide pagar, es fraudulento.",
+    "etiquetaDemostrativa": true
+  }
+]

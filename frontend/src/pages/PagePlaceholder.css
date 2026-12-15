@@ -1,0 +1,99 @@
+/* Estilos compartidos para páginas en construcción */
+
+.page-container {
+  flex: 1;
+  padding: 50px 7%;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.page-header {
+  margin-bottom: 40px;
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 24px;
+  padding: 10px 18px;
+  min-height: 48px;
+  border: 2px solid #E1EAE7;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #164E55;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.back-button:hover {
+  background: #E8F0ED;
+}
+
+.back-button:focus-visible {
+  outline: 3px solid #164E55;
+  outline-offset: 4px;
+}
+
+.page-eyebrow {
+  display: block;
+  color: #164E55;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.page-header h1 {
+  margin: 0 0 12px;
+  color: #263B3D;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.page-subtitle {
+  margin: 0;
+  color: #526769;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 600px;
+}
+
+.placeholder-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 50px 30px;
+  border: 1px dashed #C5D8D3;
+  border-radius: 20px;
+  background: #F5F8F7;
+  text-align: center;
+  color: #526769;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.placeholder-card p {
+  margin: 0;
+}
+
+.placeholder-icon {
+  font-size: 2.8rem;
+}
+
+.placeholder-note {
+  color: #8AACAA;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 520px) {
+  .page-container {
+    padding: 36px 6%;
+  }
+}

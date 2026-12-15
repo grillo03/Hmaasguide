@@ -1,0 +1,398 @@
+.detalle-container {
+  flex: 1;
+  padding: 40px 7%;
+  max-width: 860px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ── Navegación ── */
+
+.detalle-nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.btn-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 20px;
+  min-height: 48px;
+  border: 2px solid #164E55;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #164E55;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-volver:hover {
+  background: #E8F0ED;
+}
+
+.btn-volver:focus-visible {
+  outline: 3px solid #164E55;
+  outline-offset: 4px;
+}
+
+.btn-volver--secundario {
+  border-color: #C5D8D3;
+  color: #526769;
+}
+
+.btn-volver--secundario:hover {
+  background: #F5F8F7;
+}
+
+/* ── Encabezado ── */
+
+.detalle-header {
+  margin-bottom: 28px;
+}
+
+.detalle-header-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.detalle-icono {
+  font-size: 3rem;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.detalle-categoria {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 3px 12px;
+  border-radius: 20px;
+  background: #E8F0ED;
+  color: #164E55;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.detalle-titulo {
+  margin: 0;
+  color: #263B3D;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  line-height: 1.2;
+}
+
+.detalle-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+  color: #526769;
+  font-size: 0.95rem;
+}
+
+.detalle-tiempo,
+.detalle-institucion {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ── Etiqueta demostrativa ── */
+
+.etiqueta-demo {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: #FEF9C3;
+  border: 1px solid #FDE047;
+  color: #713F12;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+/* ── Aviso de seguridad ── */
+
+.aviso-seguridad {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px 20px;
+  margin-bottom: 32px;
+  border-radius: 14px;
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  color: #1E40AF;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.aviso-icono {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.aviso-seguridad strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.aviso-seguridad ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.aviso-seguridad li {
+  margin-bottom: 4px;
+}
+
+/* ── Secciones ── */
+
+.detalle-seccion {
+  margin-bottom: 36px;
+}
+
+.detalle-seccion-titulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  color: #164E55;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #E5ECEA;
+  padding-bottom: 10px;
+}
+
+/* ── Requisitos ── */
+
+.requisitos-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.requisito-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #FFFFFF;
+  border: 1px solid #E1EAE7;
+  border-radius: 10px;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #263B3D;
+}
+
+.requisito-check {
+  color: #164E55;
+  font-weight: 800;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ── Pasos ── */
+
+.pasos-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.paso-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px;
+  background: #FFFFFF;
+  border: 1px solid #E1EAE7;
+  border-radius: 16px;
+}
+
+.paso-numero {
+  display: grid;
+  place-items: center;
+  min-width: 48px;
+  min-height: 48px;
+  border-radius: 50%;
+  background: #164E55;
+  color: #FFFFFF;
+  font-size: 1.3rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.paso-contenido {
+  flex: 1;
+}
+
+.paso-titulo {
+  margin: 0 0 8px;
+  color: #164E55;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.paso-descripcion {
+  margin: 0 0 10px;
+  color: #263B3D;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.paso-consejo {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  color: #166534;
+  font-size: 0.93rem;
+  line-height: 1.6;
+}
+
+/* ── Nota importante ── */
+
+.nota-importante {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 20px;
+  margin-bottom: 32px;
+  border-radius: 14px;
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  color: #9A3412;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.nota-icono {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.nota-importante p {
+  margin: 0;
+}
+
+/* ── Portal oficial ── */
+
+.enlace-oficial-seccion {
+  padding: 28px;
+  background: #F5F8F7;
+  border: 1px solid #E1EAE7;
+  border-radius: 16px;
+}
+
+.enlace-instruccion {
+  margin: 0 0 16px;
+  color: #526769;
+  font-size: 1rem;
+}
+
+.btn-portal-oficial {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  min-height: 52px;
+  border-radius: 12px;
+  background: #164E55;
+  color: #FFFFFF;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.15s;
+  margin-bottom: 12px;
+}
+
+.btn-portal-oficial:hover {
+  background: #0F3A40;
+}
+
+.btn-portal-oficial:focus-visible {
+  outline: 3px solid #164E55;
+  outline-offset: 4px;
+}
+
+.enlace-url {
+  margin: 0;
+  color: #557174;
+  font-size: 0.88rem;
+  word-break: break-all;
+}
+
+/* ── No encontrado ── */
+
+.detalle-no-encontrado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 60px 20px;
+  text-align: center;
+  color: #526769;
+  font-size: 1.05rem;
+}
+
+.detalle-no-encontrado span {
+  font-size: 3rem;
+}
+
+.detalle-no-encontrado h1 {
+  margin: 0;
+  color: #263B3D;
+}
+
+.detalle-no-encontrado p {
+  margin: 0;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 600px) {
+  .detalle-container {
+    padding: 28px 5%;
+  }
+
+  .detalle-header-top {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .paso-item {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .paso-numero {
+    min-width: 42px;
+    min-height: 42px;
+    font-size: 1.1rem;
+  }
+}

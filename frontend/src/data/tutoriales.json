@@ -1,0 +1,199 @@
+[
+  {
+    "id": "conectar-wifi",
+    "categoria": "Conectividad",
+    "icono": "📶",
+    "titulo": "Cómo conectarte a una red Wi-Fi",
+    "descripcion": "Aprende a conectar tu teléfono o computadora a una red Wi-Fi para acceder a internet sin usar tus datos móviles.",
+    "tiempoEstimado": "5 minutos",
+    "requisitos": [
+      "Un teléfono, tableta o computadora",
+      "Conocer el nombre de la red Wi-Fi a la que quieres conectarte",
+      "Conocer la contraseña de esa red Wi-Fi"
+    ],
+    "pasos": [
+      {
+        "numero": 1,
+        "titulo": "Abre la configuración de tu dispositivo",
+        "descripcion": "En un teléfono o tableta, busca el ícono de un engrane o rueda dentada. Generalmente está en la pantalla principal o en el cajón de aplicaciones. En una computadora con Windows, busca el símbolo de Wi-Fi en la esquina inferior derecha de la pantalla.",
+        "consejo": "También puedes deslizar el dedo desde la parte superior de la pantalla hacia abajo para ver un acceso rápido al Wi-Fi."
+      },
+      {
+        "numero": 2,
+        "titulo": "Busca la opción Wi-Fi o Conexiones",
+        "descripcion": "Dentro de Configuración, busca una opción que diga Wi-Fi, Redes o Conexiones. Tócala para abrirla. Verás una lista de redes disponibles cerca de ti."
+      },
+      {
+        "numero": 3,
+        "titulo": "Activa el Wi-Fi si está apagado",
+        "descripcion": "Si ves un interruptor junto a Wi-Fi y está en gris o apagado, tócalo para activarlo. Cuando esté activo, el interruptor se pondrá de color (generalmente azul o verde) y aparecerán las redes disponibles.",
+        "consejo": "Si no ves ninguna red, intenta acercarte más al router o punto de acceso Wi-Fi."
+      },
+      {
+        "numero": 4,
+        "titulo": "Selecciona tu red de la lista",
+        "descripcion": "Busca en la lista el nombre de tu red Wi-Fi y tócalo para seleccionarlo. Las redes con más barras de señal tienen mejor conexión.",
+        "consejo": "Si no reconoces el nombre de tu red, pregunta a alguien de confianza en casa cuál es el nombre correcto. Evita conectarte a redes desconocidas."
+      },
+      {
+        "numero": 5,
+        "titulo": "Ingresa la contraseña y conéctate",
+        "descripcion": "Aparecerá una ventana para escribir la contraseña. Escríbela con cuidado, respetando mayúsculas y minúsculas. Cuando termines, toca Conectar o Unirse.",
+        "consejo": "Si la contraseña no funciona, verifica que no hayas confundido la letra O con el número 0, o la letra l con el número 1."
+      },
+      {
+        "numero": 6,
+        "titulo": "Confirma que estás conectado",
+        "descripcion": "Cuando la conexión sea exitosa, verás el nombre de tu red con un palomita o la palabra Conectado. El ícono de Wi-Fi también aparecerá en la parte superior de tu pantalla."
+      }
+    ],
+    "etiquetaDemostrativa": true
+  },
+  {
+    "id": "whatsapp-fotos",
+    "categoria": "Comunicaciones",
+    "icono": "📸",
+    "titulo": "Cómo enviar fotografías por WhatsApp",
+    "descripcion": "Aprende a compartir fotos con tus familiares y amigos de forma sencilla usando WhatsApp.",
+    "tiempoEstimado": "5 minutos",
+    "requisitos": [
+      "Un teléfono con WhatsApp instalado",
+      "Conexión a internet (Wi-Fi o datos móviles)",
+      "Tener guardado el contacto al que quieres enviar la foto"
+    ],
+    "pasos": [
+      {
+        "numero": 1,
+        "titulo": "Abre WhatsApp",
+        "descripcion": "Busca el ícono verde de WhatsApp en tu teléfono y tócalo para abrirlo. Verás la lista de tus conversaciones recientes."
+      },
+      {
+        "numero": 2,
+        "titulo": "Abre la conversación con la persona",
+        "descripcion": "Busca en la lista el nombre de la persona a quien quieres enviar la foto y toca su nombre para abrir la conversación. Si no la ves, puedes usar el ícono de búsqueda (lupa) y escribir su nombre.",
+        "consejo": "Si es la primera vez que le escribes a alguien, toca el ícono de lápiz o de nuevo chat para buscar su nombre entre tus contactos."
+      },
+      {
+        "numero": 3,
+        "titulo": "Toca el ícono de adjuntar",
+        "descripcion": "Dentro de la conversación, busca el ícono de un clip o de una imagen junto al cuadro donde escribes los mensajes. Tócalo para ver las opciones de envío."
+      },
+      {
+        "numero": 4,
+        "titulo": "Elige Galería o Fotos",
+        "descripcion": "Aparecerán varias opciones. Toca Galería o Fotos para ver las imágenes guardadas en tu teléfono.",
+        "consejo": "También puedes tocar Cámara si quieres tomar una foto nueva en ese momento."
+      },
+      {
+        "numero": 5,
+        "titulo": "Selecciona la foto que quieres enviar",
+        "descripcion": "Busca la foto que deseas compartir y tócala para seleccionarla. Aparecerá una marca de selección. Puedes seleccionar más de una foto si lo deseas."
+      },
+      {
+        "numero": 6,
+        "titulo": "Agrega un mensaje si quieres y envía",
+        "descripcion": "Puedes escribir un mensaje corto junto a la foto en el cuadro que aparece en la parte inferior. Cuando estés listo, toca el botón verde de enviar (ícono de avión de papel).",
+        "consejo": "Verás una palomita gris cuando el mensaje se envíe, una palomita gris doble cuando llegue al teléfono de la persona, y palomitas azules cuando la persona lo haya visto."
+      }
+    ],
+    "etiquetaDemostrativa": true
+  },
+  {
+    "id": "videollamada",
+    "categoria": "Comunicaciones",
+    "icono": "📹",
+    "titulo": "Cómo realizar una videollamada",
+    "descripcion": "Aprende a ver y hablar con tus seres queridos cara a cara usando el teléfono, aunque estén lejos.",
+    "tiempoEstimado": "10 minutos",
+    "requisitos": [
+      "Un teléfono, tableta o computadora con cámara y micrófono",
+      "Conexión a internet (Wi-Fi o datos móviles)",
+      "Una aplicación de videollamadas instalada: WhatsApp, FaceTime o Google Meet",
+      "La otra persona también debe tener la misma aplicación"
+    ],
+    "pasos": [
+      {
+        "numero": 1,
+        "titulo": "Elige la aplicación que vas a usar",
+        "descripcion": "Las opciones más comunes son: WhatsApp (disponible para todos), FaceTime (solo para iPhone y iPad de Apple), y Google Meet (disponible para todos). Si no estás seguro cuál usar, WhatsApp es la más común en México.",
+        "consejo": "Ambas personas deben tener la misma aplicación instalada para poder conectarse."
+      },
+      {
+        "numero": 2,
+        "titulo": "Abre la conversación con la persona",
+        "descripcion": "En WhatsApp, abre la conversación de la persona a quien quieres llamar. En Google Meet, abre la aplicación y toca Nueva reunión."
+      },
+      {
+        "numero": 3,
+        "titulo": "Toca el ícono de videollamada",
+        "descripcion": "En WhatsApp, busca en la parte superior de la conversación el ícono de una cámara de video y tócalo. En Google Meet, después de crear la reunión, comparte el enlace con la otra persona.",
+        "consejo": "Si ves un ícono de teléfono y uno de cámara, toca el de cámara para hacer una videollamada. El de teléfono hace solo llamada de voz."
+      },
+      {
+        "numero": 4,
+        "titulo": "Espera a que la otra persona conteste",
+        "descripcion": "Escucharás un sonido de llamada mientras esperas. Cuando la otra persona conteste, podrán verse y escucharse mutuamente."
+      },
+      {
+        "numero": 5,
+        "titulo": "Habla con claridad y mira a la cámara",
+        "descripcion": "Para que la otra persona te vea bien a los ojos, mira directamente al pequeño punto de la cámara que está en la parte superior de tu teléfono, no a la pantalla.",
+        "consejo": "Si la imagen o el sonido se escucha cortado, puede ser que la conexión a internet sea lenta. Intenta acercarte más al router Wi-Fi."
+      },
+      {
+        "numero": 6,
+        "titulo": "Termina la llamada cuando quieras",
+        "descripcion": "Para finalizar la videollamada, toca el botón rojo de colgar, que generalmente tiene un ícono de teléfono o cámara con una X o una línea diagonal."
+      }
+    ],
+    "etiquetaDemostrativa": true
+  },
+  {
+    "id": "buscar-internet",
+    "categoria": "Internet",
+    "icono": "🔍",
+    "titulo": "Cómo buscar información en internet",
+    "descripcion": "Aprende a encontrar información confiable en internet usando el buscador Google de forma sencilla y segura.",
+    "tiempoEstimado": "5 minutos",
+    "requisitos": [
+      "Un teléfono, tableta o computadora",
+      "Conexión a internet"
+    ],
+    "pasos": [
+      {
+        "numero": 1,
+        "titulo": "Abre el navegador de internet",
+        "descripcion": "El navegador es la aplicación que usas para visitar páginas de internet. Los más comunes son Chrome (ícono circular de colores), Safari (ícono de brújula azul en iPhone) y Edge (ícono azul en computadoras Windows). Toca o haz clic en su ícono para abrirlo."
+      },
+      {
+        "numero": 2,
+        "titulo": "Escribe tu pregunta en la barra de búsqueda",
+        "descripcion": "En la parte superior de la pantalla verás una barra larga. Tócala y escribe lo que quieres buscar con tus propias palabras. Por ejemplo: receta de arroz, número del IMSS, o cómo solicitar mi CURP.",
+        "consejo": "No necesitas escribir perfectamente. Google entiende aunque haya errores pequeños de ortografía."
+      },
+      {
+        "numero": 3,
+        "titulo": "Presiona Buscar o la tecla Enter",
+        "descripcion": "Cuando termines de escribir, toca el botón Buscar en el teclado de tu teléfono (puede decir Ir, Buscar o tener un ícono de lupa), o presiona la tecla Enter en una computadora."
+      },
+      {
+        "numero": 4,
+        "titulo": "Revisa los resultados",
+        "descripcion": "Verás una lista de resultados. Cada resultado tiene un título en azul o verde y una descripción breve. Lee los títulos para ver cuál puede responder tu pregunta y toca el que te parezca más útil.",
+        "consejo": "Prefiere los resultados de sitios oficiales como gob.mx, imss.gob.mx o sitios de instituciones conocidas. Desconfía de páginas que piden dinero o datos personales para darte la información."
+      },
+      {
+        "numero": 5,
+        "titulo": "Lee la información de la página",
+        "descripcion": "Una vez dentro de la página, lee la información. Si la letra es muy pequeña, puedes agrandarla: en un teléfono, separa dos dedos sobre la pantalla; en una computadora, mantén presionada la tecla Ctrl y presiona el signo más (+).",
+        "consejo": "Si la información no es la que buscabas, usa el botón de retroceso (flecha hacia la izquierda) para volver a los resultados y probar con otro."
+      },
+      {
+        "numero": 6,
+        "titulo": "Vuelve a buscar si necesitas más información",
+        "descripcion": "Si no encontraste lo que buscabas, regresa a la barra de búsqueda y prueba con palabras diferentes o más específicas. Por ejemplo, si buscaste receta de arroz y quieres algo más concreto, prueba con arroz rojo mexicano fácil."
+      }
+    ],
+    "etiquetaDemostrativa": true
+  }
+]

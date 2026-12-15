@@ -1,0 +1,49 @@
+
+.header {
+  min-height: 76px;
+  padding: 16px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #FFFFFF;
+  border-bottom: 1px solid #E5ECEA;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #164E55;
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand:focus-visible {
+  outline: 3px solid #164E55;
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 13px;
+  flex-shrink: 0;
+}
+
+.header-tag {
+  color: #557174;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 520px) {
+  .header {
+    padding: 14px 5%;
+  }
+
+  .header-tag {
+    display: none;
+  }
+}

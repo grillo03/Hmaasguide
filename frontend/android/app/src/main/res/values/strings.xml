@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">HmaasGuide</string>
+    <string name="title_activity_main">HmaasGuide</string>
+    <string name="package_name">com.hmaasguide.app</string>
+    <string name="custom_url_scheme">com.hmaasguide.app</string>
+</resources>
